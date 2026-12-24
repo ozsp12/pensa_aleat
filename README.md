@@ -1,33 +1,15 @@
 # Pensamentos Aleatórios
 
-**Pensamentos Aleatórios** é uma série de vídeos do canal educacional de Osvaldo L. Santos-Pereira no YouTube, dedicada a reflexões pessoais e discussões sobre ciência, matemática, tecnologia, inteligência artificial, educação, filosofia, sociedade e outros assuntos que despertem o interesse do autor. Não há uma ementa fixa nem a pretensão de esgotar os temas abordados. Cada episódio parte de uma pauta aberta, que pode se desdobrar livremente durante a gravação.
-
-Este repositório reúne os materiais complementares da série, incluindo registros das discussões, referências bibliográficas, documentos de apoio, correções e erratas. A proposta é preservar a espontaneidade dos vídeos e, ao mesmo tempo, permitir que as afirmações factuais sejam examinadas posteriormente à luz das evidências disponíveis. Opiniões, hipóteses, especulações e resultados estabelecidos devem ser distinguidos.
+Pensamentos Aleatórios é uma série de reflexões pessoais de Osvaldo L. Santos-Pereira sobre ciência, tecnologia, economia, educação, filosofia, sociedade e outros temas de seu interesse, abordados livremente em episódios publicados no YouTube.
 
 [Canal educacional no YouTube](https://www.youtube.com/@ozlsp12)
 
-## Dinâmica dos episódios
-
-1. **Pauta:** discussão preliminar dos assuntos, levantamento de questões e identificação de referências relevantes.
-2. **Gravação:** exposição livre das ideias pelo autor, sem necessidade de seguir um roteiro rígido.
-3. **Publicação:** disponibilização do episódio no YouTube.
-4. **Transcrição e revisão:** análise da pauta e da transcrição, verificação das afirmações factuais e identificação de imprecisões, erros ou informações que exijam contextualização.
-5. **Documento complementar:** elaboração de um PDF em português com a síntese das discussões, correções, erratas e referências bibliográficas, numeradas na ordem de aparição. As correções devem indicar, quando disponível, o trecho e o instante correspondente no vídeo, além de apresentar a informação revisada e sua fundamentação.
-6. **Material editorial:** preparação do título definitivo, da descrição com capítulos e marcações de tempo verificadas, e da thumbnail, quando necessário.
-
-### Padrão dos títulos
-
-`Tema 1, tema 2, tema 3 | Pensamentos Aleatórios | EP 01`
-
-Os temas e o número do episódio serão adaptados ao conteúdo de cada vídeo. A descrição incluirá os capítulos do episódio, os links para materiais complementares e as referências pertinentes.
-
 ## Episódios
 
-- [EP 01 — Assistir no YouTube](https://www.youtube.com/watch?v=Aknie9kl1-Y)
-
-Cada episódio terá uma pasta numerada (`ep_01/`, `ep_02/` etc.) para seus documentos e materiais específicos, à medida que forem produzidos. Os recursos visuais e sonoros compartilhados da série serão organizados em [assets/](assets/).
+- **[EP 01](https://www.youtube.com/watch?v=Aknie9kl1-Y)** — Reflexões sobre inteligência artificial, a hipótese do universo como simulação computacional e a conjectura bem-humorada sobre o uso do número 42 como semente aleatória em modelos de IA, inspirada em Douglas Adams.
 
 ## Sobre o autor
+
 
 
 **Dr. Osvaldo L. Santos-Pereira**<br>
