@@ -6,7 +6,7 @@ Pensamentos Aleatórios é uma série de reflexões pessoais de Osvaldo L. Santo
 
 ## Episódios
 
-- **[EP 01](https://www.youtube.com/watch?v=Aknie9kl1-Y)** — Educação, inteligência artificial e o futuro do trabalho intelectual: formação acadêmica, automação, pesquisa científica, demonstrações formais e transformações sociais. [Texto](ep_01/texto.md) · [PDF ilustrado](ep_01/Pensamentos_Aleatorios_EP01.pdf).
+- **[EP 01](https://www.youtube.com/watch?v=Aknie9kl1-Y)** — Educação, inteligência artificial e o futuro do trabalho intelectual: formação acadêmica, automação, pesquisa científica, demonstrações formais e transformações sociais. [Capítulos e referências](ep_01/) · [PDF ilustrado](ep_01/Pensamentos_Aleatorios_EP01.pdf).
 
 ## Sobre o autor
 
